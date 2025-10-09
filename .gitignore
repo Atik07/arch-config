@@ -1,0 +1,6 @@
+*.cache
+*.log
+*.lock
+*.db
+__pycache__/
+
